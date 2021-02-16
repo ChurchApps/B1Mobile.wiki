@@ -20,7 +20,7 @@ The goal is to offer a very basic app for small churches that don't have anythin
 * This will require updating Giving Api to accept popular gateways like Stripe and Paypal.  Need to research other platforms that are easy for churches to gain access to and have low fees.
 * LCS will not be involved in handling the money.  The app connects directly to the church's payment gateway.
 
-# 1.3 - Polish
+# 1.3 - Pollish
 
 * Update the Bible tab to work offline.  We can store JSON values of the WEB and KJV, but will have copyright issues with other versions.  May need a toggle to still get to BibleGateway for other translations when online.
 * Update checkin to optionally send commands to a checkin station (ChumsCheckin) to print name tags.
