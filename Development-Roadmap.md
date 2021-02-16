@@ -32,3 +32,8 @@ The goal is to offer a very basic app for small churches that don't have anythin
 
 * Use the group membership data from MembershipApi / Chums to show the groups the user is a member of.
 * Optionally allow for group chat / message board to be enabled.  This should be a way for small groups to connect, send prayer requests, etc.
+
+# Future Ideas
+
+* Integrate with SermonAudio to pull live sermons and a feed of previous ones.
+* Add an events calendar once Chums is updated to track resources
